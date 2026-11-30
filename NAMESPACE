@@ -21,6 +21,7 @@ importFrom(MASS, studres)
 importFrom(MASS, mvrnorm)
 importFrom(survival, Surv)
 importFrom(survival, survreg)
+importFrom("stats", "pf", "qf")
 importFrom(survival, coxph)
 importFrom("grDevices", "dev.new", "dev.off", "pdf")
 importFrom("graphics", "abline", "axis", "barplot", "box", "boxplot",
